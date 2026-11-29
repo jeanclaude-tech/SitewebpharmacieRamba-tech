@@ -1,0 +1,2443 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#075e54">
+
+<title>Pharmacie Ramba | Votre santé, notre priorité</title>
+
+<meta name="description" content="Bienvenue à Pharmacie Ramba. Deux établissements à Bujumbura, Burundi. Votre santé, notre priorité.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+  --primary: #075e54;
+  --secondary: #0d9488;
+  --accent: #c49a45;
+  --dark: #142b28;
+  --text: #52615f;
+  --light: #f3f8f6;
+  --white: #ffffff;
+  --border: #e4ece9;
+  --shadow: 0 12px 35px rgba(7,94,84,.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, select {
+  font: inherit;
+}
+
+.container {
+  width: min(1160px, 92%);
+  margin: auto;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: var(--primary);
+  color: white;
+  padding: 9px 0;
+  font-size: 13px;
+}
+
+.topbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.topbar-info {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.topbar i {
+  color: #d7bd7e;
+  margin-right: 6px;
+}
+
+/* HEADER */
+
+.header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 20px rgba(0,0,0,.05);
+}
+
+.header-content {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 49px;
+  height: 49px;
+  border-radius: 14px;
+  background: var(--primary);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+}
+
+.logo-text h2 {
+  font-family: 'Manrope', sans-serif;
+  color: var(--primary);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.logo-text span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav a {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark);
+  transition: .3s;
+}
+
+.nav a:hover {
+  color: var(--secondary);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.language-select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px;
+  color: var(--primary);
+  background: white;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: var(--primary);
+  color: white;
+  width: 42px;
+  height: 42px;
+  border-radius: 9px;
+  font-size: 18px;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    linear-gradient(110deg, rgba(5,55,49,.96), rgba(7,94,84,.82)),
+    url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=85')
+    center/cover no-repeat;
+  color: white;
+  padding: 105px 0 110px;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero-label i {
+  color: #e4c57c;
+}
+
+.hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(36px, 6vw, 61px);
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  color: #e6c77e;
+}
+
+.hero p {
+  max-width: 600px;
+  color: rgba(255,255,255,.88);
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 23px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: white;
+  color: var(--primary);
+}
+
+.btn-primary:hover {
+  background: #e8f4f0;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255,255,255,.6);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--primary);
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: white;
+  box-shadow: var(--shadow);
+  position: relative;
+  margin-top: -35px;
+  z-index: 2;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: center;
+}
+
+.trust-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #eaf5f1;
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+}
+
+.trust-item strong {
+  display: block;
+  color: var(--dark);
+  font-size: 13px;
+}
+
+.trust-item small {
+  color: #83908d;
+  font-size: 11px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+  padding: 85px 0;
+}
+
+.section-light {
+  background: var(--light);
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.section-heading span {
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-family: 'Manrope', sans-serif;
+  color: var(--dark);
+  font-size: clamp(26px, 4vw, 38px);
+  line-height: 1.3;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  font-size: 14px;
+}
+
+/* PHARMACY PHOTO PLACEHOLDERS */
+
+.pharmacy-photo-placeholder {
+  min-height: 230px;
+  border: 2px dashed #9bbdb3;
+  border-radius: 14px;
+  background: linear-gradient(135deg,#edf7f3,#f9fcfa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  color: var(--primary);
+}
+
+.pharmacy-photo-placeholder i {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.pharmacy-photo-placeholder strong {
+  display: block;
+  font-size: 15px;
+}
+
+.pharmacy-photo-placeholder small {
+  display: block;
+  color: #71847e;
+  margin-top: 5px;
+}
+
+/* FOOTER BASE */
+
+footer {
+  background: #102d29;
+  color: #d8e6e1;
+  padding: 55px 0 20px;
+}
+
+footer h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+footer p, footer a {
+  font-size: 13px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.12);
+  padding-top: 20px;
+  margin-top: 35px;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .nav {
+    gap: 13px;
+  }
+
+  .nav a {
+    font-size: 11px;
+  }
+}
+
+@media(max-width: 700px) {
+  .topbar-content {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .topbar-info {
+    justify-content: center;
+    gap: 8px 16px;
+  }
+
+  .header-content {
+    min-height: 72px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px 5%;
+    box-shadow: 0 10px 20px rgba(0,0,0,.08);
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .nav a {
+    font-size: 14px;
+    padding: 7px 0;
+  }
+
+  .hero {
+    padding: 75px 0 85px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-item {
+    justify-content: flex-start;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+}
+
+@media(max-width: 400px) {
+  .logo-text h2 {
+    font-size: 17px;
+  }
+
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .language-select {
+    max-width: 85px;
+    padding: 7px 4px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-content">
+    <div class="topbar-info">
+      <span><i class="fas fa-map-marker-alt"></i> Bujumbura, Burundi</span>
+      <span><i class="fas fa-phone"></i> +257 79 75 01 08</span>
+    </div>
+    <div>
+      <i class="fas fa-heartbeat"></i>
+      Votre santé, notre priorité
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-content">
+
+    <a href="#accueil" class="logo">
+      <div class="logo-icon">
+        <i class="fas fa-plus"></i>
+      </div>
+      <div class="logo-text">
+        <h2>PHARMACIE RAMBA</h2>
+        <span>HEALTH • CARE • TRUST</span>
+      </div>
+    </a>
+
+    <nav class="nav" id="mainNav">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#pharmacies">Nos pharmacies</a>
+      <a href="#services">Services</a>
+      <a href="#localisation">Localisation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <select class="language-select" id="languageSelect"
+              aria-label="Choisir la langue">
+        <option value="fr">FR</option>
+        <option value="rn">RN</option>
+        <option value="en">EN</option>
+      </select>
+
+      <button class="menu-toggle" id="menuToggle"
+              aria-label="Ouvrir le menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-label">
+        <i class="fas fa-shield-heart"></i>
+        Bienvenue chez Pharmacie Ramba
+      </div>
+
+      <h1>
+        Votre santé,<br>
+        <span>notre priorité.</span>
+      </h1>
+
+      <p>
+        Pharmacie Ramba vous accueille dans ses deux établissements
+        à Bujumbura. Notre engagement : vous accompagner avec
+        professionnalisme, confiance et attention.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#pharmacies" class="btn btn-primary">
+          <i class="fas fa-location-dot"></i>
+          Découvrir nos pharmacies
+        </a>
+
+        <a href="https://wa.me/25779750108"
+           target="_blank" rel="noopener"
+           class="btn btn-outline">
+          <i class="fab fa-whatsapp"></i>
+          Nous contacter
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="container">
+  <div class="trust-strip">
+    <div class="trust-grid">
+
+      <div class="trust-item">
+        <div class="trust-icon">
+          <i class="fas fa-house-medical"></i>
+        </div>
+        <div>
+          <strong>Deux établissements</strong>
+          <small>À Bujumbura, Burundi</small>
+        </div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+        <div>
+          <strong>Accueil professionnel</strong>
+          <small>Service et accompagnement</small>
+        </div>
+      </div>
+
+      <div class="trust-item">
+        <div class="trust-icon">
+          <i class="fas fa-heart-pulse"></i>
+        </div>
+        <div>
+          <strong>Votre santé d'abord</strong>
+          <small>Notre priorité quotidienne</small>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- LA SUITE ARRIVE DANS LA PARTIE 2/4 -->
+
+
+<!-- ================================
+     PHARMACIE RAMBA - PARTIE 2/4
+     À PROPOS - NOS PHARMACIES - SERVICES
+================================ -->
+
+<style>
+/* ABOUT */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about-content h3 {
+  color: var(--dark);
+  font-family: 'Manrope', sans-serif;
+  font-size: 27px;
+  line-height: 1.35;
+  margin-bottom: 18px;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.about-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.about-point {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.about-point i {
+  color: var(--secondary);
+  font-size: 17px;
+}
+
+.about-visual {
+  background: #e9f4ef;
+  padding: 18px;
+  border-radius: 18px;
+}
+
+/* BRANCHES */
+.branch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.branch-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: .3s;
+}
+
+.branch-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(7,94,84,.14);
+}
+
+.branch-photo {
+  min-height: 245px;
+  padding: 20px;
+  background: #edf6f2;
+}
+
+.branch-photo .pharmacy-photo-placeholder {
+  min-height: 205px;
+  height: 100%;
+}
+
+.branch-body {
+  padding: 25px;
+}
+
+.branch-number {
+  display: inline-block;
+  background: #e8f4ef;
+  color: var(--primary);
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.branch-body h3 {
+  font-family: 'Manrope', sans-serif;
+  color: var(--dark);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.branch-address {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.branch-address i {
+  color: var(--secondary);
+  margin-top: 5px;
+}
+
+.branch-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.branch-actions a {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 10px 14px;
+  border-radius: 7px;
+  background: var(--primary);
+  color: white;
+}
+
+.branch-actions a.secondary-action {
+  background: #eaf5f1;
+  color: var(--primary);
+}
+
+/* SERVICES */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 27px 22px;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.service-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: #eaf5f1;
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.service-card h3 {
+  color: var(--dark);
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+.service-card p {
+  font-size: 13px;
+}
+
+/* VALUES */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.value-item {
+  text-align: center;
+  padding: 23px 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: white;
+}
+
+.value-item i {
+  font-size: 25px;
+  color: var(--secondary);
+  margin-bottom: 12px;
+}
+
+.value-item h3 {
+  color: var(--dark);
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.value-item p {
+  font-size: 12px;
+}
+
+@media(max-width: 750px) {
+  .about-grid,
+  .branch-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 450px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-points {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+<!-- ================================
+     À PROPOS
+================================ -->
+<section class="section" id="apropos">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Qui sommes-nous ?</span>
+      <h2>À propos de Pharmacie Ramba</h2>
+      <p>
+        Une pharmacie de proximité engagée pour votre santé
+        et votre bien-être à Bujumbura.
+      </p>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-content">
+        <h3>
+          Votre partenaire de confiance pour
+          prendre soin de votre santé.
+        </h3>
+
+        <p>
+          Pharmacie Ramba est une structure pharmaceutique
+          présente dans deux quartiers de la ville de Bujumbura,
+          au Burundi.
+        </p>
+
+        <p>
+          Notre objectif est de contribuer au bien-être de la
+          population en proposant un accueil respectueux,
+          une orientation professionnelle et un service
+          pharmaceutique de proximité.
+        </p>
+
+        <p>
+          Nous accordons une grande importance à la qualité
+          de l'accueil, à l'écoute des patients, au respect
+          des règles pharmaceutiques et à la confiance
+          avec notre communauté.
+        </p>
+
+        <div class="about-points">
+          <div class="about-point">
+            <i class="fas fa-check-circle"></i>
+            Accueil respectueux
+          </div>
+
+          <div class="about-point">
+            <i class="fas fa-check-circle"></i>
+            Écoute et conseil
+          </div>
+
+          <div class="about-point">
+            <i class="fas fa-check-circle"></i>
+            Proximité
+          </div>
+
+          <div class="about-point">
+            <i class="fas fa-check-circle"></i>
+            Professionnalisme
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual">
+        <div class="pharmacy-photo-placeholder">
+          <div>
+            <i class="fas fa-camera"></i>
+            <strong>Photo officielle de Pharmacie Ramba</strong>
+            <small>
+              Espace réservé à une photo réelle de votre pharmacie.
+              À remplacer lorsque la photo sera disponible.
+            </small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================
+     NOS PHARMACIES
+================================ -->
+<section class="section section-light" id="pharmacies">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Nos établissements</span>
+      <h2>Retrouvez Pharmacie Ramba à Bujumbura</h2>
+      <p>
+        Deux points de proximité pour vous accueillir
+        dans différents quartiers de la capitale.
+      </p>
+    </div>
+
+    <div class="branch-grid">
+
+      <!-- PHARMACIE 1 -->
+      <article class="branch-card">
+
+        <div class="branch-photo">
+          <div class="pharmacy-photo-placeholder">
+            <div>
+              <i class="fas fa-camera"></i>
+              <strong>Photo de Pharmacie Ramba</strong>
+              <small>
+                Avenue de l'Ambassade de la RDC.
+                Insérer ici votre propre photo.
+              </small>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-body">
+          <span class="branch-number">ÉTABLISSEMENT 01</span>
+
+          <h3>Pharmacie Ramba – Centre-ville</h3>
+
+          <div class="branch-address">
+            <i class="fas fa-location-dot"></i>
+            <span>
+              Avenue de l'Ambassade de la RDC,
+              à environ 100 mètres de l'Ambassade,
+              Bujumbura, Burundi.
+            </span>
+          </div>
+
+          <div class="branch-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Ambassade+de+la+RDC+Bujumbura+Burundi"
+               target="_blank" rel="noopener">
+              <i class="fas fa-map-marker-alt"></i>
+              Voir la localisation
+            </a>
+
+            <a class="secondary-action"
+               href="https://wa.me/25779750108"
+               target="_blank" rel="noopener">
+              <i class="fab fa-whatsapp"></i>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- PHARMACIE 2 -->
+      <article class="branch-card">
+
+        <div class="branch-photo">
+          <div class="pharmacy-photo-placeholder">
+            <div>
+              <i class="fas fa-camera"></i>
+              <strong>Photo de Pharmacie Ramba</strong>
+              <small>
+                Kamenge, à côté de l'Hôpital Roi Khaled.
+                Insérer ici votre propre photo.
+              </small>
+            </div>
+          </div>
+        </div>
+
+        <div class="branch-body">
+          <span class="branch-number">ÉTABLISSEMENT 02</span>
+
+          <h3>Pharmacie Ramba – Kamenge</h3>
+
+          <div class="branch-address">
+            <i class="fas fa-location-dot"></i>
+            <span>
+              À côté du Centre Hospitalo-Universitaire
+              de Kamenge Roi Khaled (CHUK),
+              Kamenge, Bujumbura, Burundi.
+            </span>
+          </div>
+
+          <div class="branch-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Centre+Hospitalo+Universitaire+de+Kamenge+Roi+Khaled+Bujumbura"
+               target="_blank" rel="noopener">
+              <i class="fas fa-map-marker-alt"></i>
+              Voir la localisation
+            </a>
+
+            <a class="secondary-action"
+               href="https://wa.me/25779750108"
+               target="_blank" rel="noopener">
+              <i class="fab fa-whatsapp"></i>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================
+     NOS SERVICES
+================================ -->
+<section class="section" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Nos engagements</span>
+      <h2>Nos services et notre accompagnement</h2>
+      <p>
+        Un service de proximité dans le respect des
+        bonnes pratiques pharmaceutiques.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-pills"></i>
+        </div>
+        <h3>Produits pharmaceutiques</h3>
+        <p>
+          Accès aux produits pharmaceutiques disponibles
+          selon les prescriptions et les besoins des patients.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-user-doctor"></i>
+        </div>
+        <h3>Conseils pharmaceutiques</h3>
+        <p>
+          Orientation et informations sur le bon usage
+          des médicaments par un personnel qualifié.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-hand-holding-medical"></i>
+        </div>
+        <h3>Accompagnement</h3>
+        <p>
+          Une attention particulière aux besoins
+          et aux préoccupations de chaque visiteur.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-prescription"></i>
+        </div>
+        <h3>Ordonnances</h3>
+        <p>
+          Prise en charge des ordonnances dans le respect
+          des règles et des exigences pharmaceutiques.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-heart-pulse"></i>
+        </div>
+        <h3>Prévention et sensibilisation</h3>
+        <p>
+          Encourager les bonnes pratiques de santé
+          et l'utilisation responsable des médicaments.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3>Contact et assistance</h3>
+        <p>
+          Possibilité de nous contacter par téléphone
+          ou WhatsApp pour vos demandes d'information.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================
+     NOS VALEURS
+================================ -->
+<section class="section section-light">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Notre identité</span>
+      <h2>Les valeurs qui nous guident</h2>
+      <p>
+        Notre travail repose sur des valeurs essentielles
+        au service de la santé et de la communauté.
+      </p>
+    </div>
+
+    <div class="values-grid">
+
+      <div class="value-item">
+        <i class="fas fa-shield-heart"></i>
+        <h3>Confiance</h3>
+        <p>Construire une relation durable avec nos visiteurs.</p>
+      </div>
+
+      <div class="value-item">
+        <i class="fas fa-scale-balanced"></i>
+        <h3>Responsabilité</h3>
+        <p>Agir avec sérieux et respect des règles professionnelles.</p>
+      </div>
+
+      <div class="value-item">
+        <i class="fas fa-handshake"></i>
+        <h3>Respect</h3>
+        <p>Accueillir chaque personne avec dignité.</p>
+      </div>
+
+      <div class="value-item">
+        <i class="fas fa-star"></i>
+        <h3>Qualité</h3>
+        <p>Rechercher une amélioration continue de nos services.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FIN DE LA PARTIE 2/4 -->
+<!-- NE PAS FERMER BODY OU HTML ICI -->
+
+
+<!-- =========================================
+ PHARMACIE RAMBA - PARTIE 3/4
+ LOCALISATION - GOOGLE MAPS - GALERIE - CONTACT
+========================================= -->
+
+<style>
+/* LANDMARKS */
+
+.landmark-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 25px;
+}
+
+.landmark-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.landmark-photo {
+  min-height: 260px;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+}
+
+.landmark-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent,rgba(0,0,0,.7));
+}
+
+.landmark-photo-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  padding: 22px;
+}
+
+.landmark-photo-content h3 {
+  font-size: 21px;
+  margin-bottom: 5px;
+}
+
+.landmark-photo-content p {
+  font-size: 12px;
+  color: rgba(255,255,255,.9);
+}
+
+/* Remplacer ces images par des photos vérifiées si nécessaire */
+.embassy-background {
+  background-image:
+    url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=85');
+}
+
+.hospital-background {
+  background-image:
+    url('https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=1200&q=85');
+}
+
+/* MAPS */
+
+.maps-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 25px;
+}
+
+.map-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.map-card iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  display: block;
+}
+
+.map-info {
+  padding: 20px;
+}
+
+.map-info h3 {
+  color: var(--dark);
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.map-info p {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.map-link {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--primary);
+  color: white;
+  border-radius: 7px;
+  padding: 10px 15px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.gallery-item {
+  min-height: 210px;
+  background: #eaf5f1;
+  border: 2px dashed #9bbdb3;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+  color: var(--primary);
+}
+
+.gallery-item i {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.gallery-item strong {
+  display: block;
+  font-size: 14px;
+}
+
+.gallery-item small {
+  display: block;
+  color: #71847e;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.contact-panel {
+  background: var(--primary);
+  color: white;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.contact-panel h3 {
+  font-family: 'Manrope',sans-serif;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.contact-panel > p {
+  color: rgba(255,255,255,.8);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.contact-detail {
+  display: flex;
+  gap: 13px;
+  margin: 20px 0;
+  align-items: flex-start;
+}
+
+.contact-detail i {
+  color: #e4c57c;
+  font-size: 19px;
+  margin-top: 4px;
+}
+
+.contact-detail strong {
+  display: block;
+  font-size: 13px;
+}
+
+.contact-detail span {
+  font-size: 12px;
+  color: rgba(255,255,255,.8);
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.contact-buttons a {
+  background: white;
+  color: var(--primary);
+  padding: 11px 15px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.contact-buttons a.whatsapp {
+  background: #20b86a;
+  color: white;
+}
+
+.contact-form {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+.contact-form h3 {
+  color: var(--dark);
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.contact-form > p {
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  background: #fbfdfc;
+  color: var(--dark);
+  font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--secondary);
+}
+
+.form-group textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.submit-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.submit-buttons button {
+  border: 0;
+  cursor: pointer;
+}
+
+.form-note {
+  font-size: 11px;
+  color: #788782;
+  margin-top: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:750px) {
+  .landmark-grid,
+  .maps-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:450px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-panel,
+  .contact-form {
+    padding: 22px;
+  }
+}
+</style>
+
+<!-- =========================================
+ REPÈRES ET ENVIRONNEMENT
+========================================= -->
+
+<section class="section section-light" id="reperes">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Nos environs</span>
+      <h2>Des repères pour mieux nous retrouver</h2>
+      <p>
+        Découvrez les lieux de référence situés à proximité
+        de nos deux établissements.
+      </p>
+    </div>
+
+    <div class="landmark-grid">
+
+      <!-- AMBASSADE RDC -->
+      <article class="landmark-card">
+
+        <div class="landmark-photo embassy-background">
+          <div class="landmark-photo-content">
+            <h3>Ambassade de la RDC</h3>
+            <p>
+              Avenue de l'Ambassade de la RDC,
+              Bujumbura, Burundi.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-info">
+          <h3>Repère : Ambassade de la RDC</h3>
+          <p>
+            Pharmacie Ramba Centre-ville se trouve
+            sur l'Avenue de l'Ambassade de la RDC,
+            à environ 100 mètres de l'Ambassade.
+          </p>
+          <a class="map-link"
+             href="https://www.google.com/maps/search/?api=1&query=Ambassade+de+la+RDC+Bujumbura+Burundi"
+             target="_blank" rel="noopener">
+            <i class="fas fa-map-marker-alt"></i>
+            Voir sur Google Maps
+          </a>
+        </div>
+
+      </article>
+
+      <!-- HOPITAL ROI KHALED -->
+      <article class="landmark-card">
+
+        <div class="landmark-photo hospital-background">
+          <div class="landmark-photo-content">
+            <h3>Hôpital Roi Khaled</h3>
+            <p>
+              Centre Hospitalo-Universitaire de Kamenge,
+              Bujumbura, Burundi.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-info">
+          <h3>Repère : Hôpital Roi Khaled</h3>
+          <p>
+            Pharmacie Ramba Kamenge se trouve à côté
+            de l'Hôpital Roi Khaled, un repère important
+            pour retrouver notre établissement.
+          </p>
+          <a class="map-link"
+             href="https://www.google.com/maps/search/?api=1&query=Centre+Hospitalo+Universitaire+de+Kamenge+Roi+Khaled+Bujumbura+Burundi"
+             target="_blank" rel="noopener">
+            <i class="fas fa-map-marker-alt"></i>
+            Voir sur Google Maps
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+ GOOGLE MAPS
+========================================= -->
+
+<section class="section" id="localisation">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Nous trouver</span>
+      <h2>Nos localisations à Bujumbura</h2>
+      <p>
+        Consultez les cartes pour vous orienter
+        vers nos deux établissements.
+      </p>
+    </div>
+
+    <div class="maps-grid">
+
+      <div class="map-card">
+        <iframe
+          title="Carte Avenue de l'Ambassade de la RDC"
+          src="https://maps.google.com/maps?q=Ambassade%20de%20la%20RDC%20Bujumbura%20Burundi&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <div class="map-info">
+          <h3>Pharmacie Ramba – Centre-ville</h3>
+          <p>
+            Avenue de l'Ambassade de la RDC,
+            Bujumbura, Burundi.
+          </p>
+          <a class="map-link"
+             href="https://www.google.com/maps/search/?api=1&query=Ambassade+de+la+RDC+Bujumbura+Burundi"
+             target="_blank" rel="noopener">
+            Itinéraire Google Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <iframe
+          title="Carte Hôpital Roi Khaled Kamenge"
+          src="https://maps.google.com/maps?q=Centre%20Hospitalo%20Universitaire%20de%20Kamenge%20Roi%20Khaled%20Bujumbura&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <div class="map-info">
+          <h3>Pharmacie Ramba – Kamenge</h3>
+          <p>
+            À côté de l'Hôpital Roi Khaled,
+            Kamenge, Bujumbura, Burundi.
+          </p>
+          <a class="map-link"
+             href="https://www.google.com/maps/search/?api=1&query=Centre+Hospitalo+Universitaire+de+Kamenge+Roi+Khaled+Bujumbura"
+             target="_blank" rel="noopener">
+            Itinéraire Google Maps
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+ GALERIE PHARMACIE RAMBA
+========================================= -->
+
+<section class="section section-light" id="galerie">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Notre galerie</span>
+      <h2>Découvrez Pharmacie Ramba</h2>
+      <p>
+        Les espaces ci-dessous sont réservés aux photos
+        réelles de nos établissements et de nos équipes.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <div>
+          <i class="fas fa-camera"></i>
+          <strong>Pharmacie Ramba – Centre-ville</strong>
+          <small>Insérer votre photo officielle ici.</small>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div>
+          <i class="fas fa-camera"></i>
+          <strong>Pharmacie Ramba – Kamenge</strong>
+          <small>Insérer votre photo officielle ici.</small>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <div>
+          <i class="fas fa-camera"></i>
+          <strong>Notre équipe</strong>
+          <small>Insérer une photo de votre équipe ici.</small>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================
+ CONTACT
+========================================= -->
+
+<section class="section" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Restons en contact</span>
+      <h2>Contactez Pharmacie Ramba</h2>
+      <p>
+        Une question ou une demande d'information ?
+        Nous sommes à votre écoute.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-panel">
+        <h3>Parlons de vos besoins</h3>
+
+        <p>
+          Contactez-nous par téléphone ou WhatsApp.
+          Nous vous répondrons dès que possible.
+        </p>
+
+        <div class="contact-detail">
+          <i class="fas fa-phone"></i>
+          <div>
+            <strong>Téléphone</strong>
+            <span>+257 79 75 01 08</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <strong>WhatsApp</strong>
+            <span>+257 79 75 01 08</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <strong>Adresse e-mail</strong>
+            <span>Adresse officielle à compléter</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Adresse</strong>
+            <span>Bujumbura, Burundi</span>
+          </div>
+        </div>
+
+        <div class="contact-buttons">
+          <a href="tel:+25779750108">
+            <i class="fas fa-phone"></i>
+            Appeler
+          </a>
+
+          <a class="whatsapp"
+             href="https://wa.me/25779750108"
+             target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i>
+            Écrire sur WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- FORMULAIRE CONTACT -->
+      <form class="contact-form" id="contactForm">
+
+        <h3>Envoyez-nous un message</h3>
+
+        <p>
+          Remplissez les informations ci-dessous.
+          Vous pourrez ensuite envoyer votre message
+          directement sur WhatsApp.
+        </p>
+
+        <div class="form-group">
+          <label for="contactName">Nom complet</label>
+          <input
+            type="text"
+            id="contactName"
+            placeholder="Votre nom complet"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="contactEmail">Votre adresse e-mail</label>
+          <input
+            type="email"
+            id="contactEmail"
+            placeholder="exemple@email.com"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="contactSubject">Sujet</label>
+          <select id="contactSubject" required>
+            <option value="">Choisir un sujet</option>
+            <option>Demande d'information</option>
+            <option>Information sur nos services</option>
+            <option>Localisation de nos pharmacies</option>
+            <option>Autre demande</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Votre message</label>
+          <textarea
+            id="contactMessage"
+            placeholder="Écrivez votre message ici..."
+            required></textarea>
+        </div>
+
+        <div class="submit-buttons">
+          <button type="submit" class="btn btn-primary">
+            <i class="fab fa-whatsapp"></i>
+            Envoyer par WhatsApp
+          </button>
+        </div>
+
+        <p class="form-note">
+          Le bouton ouvre WhatsApp avec votre message préparé.
+          Vous devrez confirmer l'envoi dans WhatsApp.
+        </p>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- FIN PARTIE 3/4 -->
+<!-- NE PAS FERMER BODY OU HTML ICI -->
+
+<!-- =========================================
+ PHARMACIE RAMBA - PARTIE 4/4
+ FOOTER - NOTIFICATIONS - LANGUES - JAVASCRIPT
+========================================= -->
+
+<style>
+/* FOOTER */
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 35px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.footer-logo-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: white;
+  color: var(--primary);
+  border-radius: 10px;
+  font-size: 21px;
+}
+
+.footer-logo h3 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.footer-logo small {
+  color: #d7bd7e;
+  letter-spacing: 1.5px;
+  font-size: 9px;
+}
+
+.footer-column p {
+  color: #c1d3cd;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #c1d3cd;
+  transition: .3s;
+}
+
+.footer-column a:hover {
+  color: white;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.footer-socials a {
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,.1);
+  color: white;
+}
+
+.footer-socials a:hover {
+  background: var(--secondary);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* FLOATING WHATSAPP */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  background: #20b86a;
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  z-index: 999;
+  box-shadow: 0 7px 22px rgba(0,0,0,.2);
+  transition: .3s;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.08);
+}
+
+/* NOTIFICATIONS */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 25px;
+  transform: translate(-50%, 120px);
+  background: #153d35;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: max-content;
+  max-width: 90%;
+  font-size: 13px;
+  opacity: 0;
+  transition: .35s ease;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.toast i {
+  color: #7ce0ae;
+  font-size: 18px;
+}
+
+@media(max-width:750px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+}
+
+@media(max-width:450px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-about {
+    grid-column: auto;
+  }
+
+  .footer-bottom {
+    justify-content: center;
+    text-align: center;
+  }
+}
+</style>
+
+<!-- =========================================
+ FOOTER
+========================================= -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-column footer-about">
+
+        <div class="footer-logo">
+          <div class="footer-logo-icon">
+            <i class="fas fa-plus"></i>
+          </div>
+
+          <div>
+            <h3>PHARMACIE RAMBA</h3>
+            <small>HEALTH • CARE • TRUST</small>
+          </div>
+        </div>
+
+        <p>
+          Votre santé, notre priorité.
+          Deux établissements à Bujumbura, au Burundi,
+          engagés pour un accueil professionnel,
+          la confiance et le bien-être de la communauté.
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://wa.me/25779750108"
+             target="_blank" rel="noopener"
+             aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+
+          <a href="tel:+25779750108"
+             aria-label="Téléphone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="footer-column">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#pharmacies">Nos pharmacies</a></li>
+          <li><a href="#services">Nos services</a></li>
+          <li><a href="#localisation">Localisation</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Nous contacter</h3>
+
+        <p>
+          <i class="fas fa-phone"></i>
+          +257 79 75 01 08
+        </p>
+
+        <p>
+          <i class="fas fa-location-dot"></i>
+          Bujumbura, Burundi
+        </p>
+
+        <p>
+          <i class="fas fa-envelope"></i>
+          Adresse Gmail à compléter
+        </p>
+
+        <a href="https://wa.me/25779750108"
+           target="_blank" rel="noopener">
+          Écrire sur WhatsApp
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>
+        © <span id="currentYear"></span>
+        Pharmacie Ramba. Tous droits réservés.
+      </span>
+
+      <span>
+        Votre santé, notre priorité.
+      </span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="floating-whatsapp"
+   href="https://wa.me/25779750108"
+   target="_blank" rel="noopener"
+   aria-label="Contacter Pharmacie Ramba sur WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- NOTIFICATION -->
+<div class="toast" id="siteToast" role="status" aria-live="polite">
+  <i class="fas fa-circle-check"></i>
+  <span id="toastMessage">Bienvenue chez Pharmacie Ramba.</span>
+</div>
+
+<!-- =========================================
+ JAVASCRIPT
+========================================= -->
+
+<script>
+/* MENU MOBILE */
+
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+if (menuToggle && mainNav) {
+  menuToggle.addEventListener("click", function() {
+    mainNav.classList.toggle("active");
+
+    const icon = menuToggle.querySelector("i");
+
+    if (mainNav.classList.contains("active")) {
+      icon.className = "fas fa-times";
+    } else {
+      icon.className = "fas fa-bars";
+    }
+  });
+
+  mainNav.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+      mainNav.classList.remove("active");
+      menuToggle.querySelector("i").className = "fas fa-bars";
+    });
+  });
+}
+
+/* NOTIFICATIONS */
+
+let toastTimer;
+
+function showToast(message) {
+  const toast = document.getElementById("siteToast");
+  const messageBox = document.getElementById("toastMessage");
+
+  if (!toast || !messageBox) return;
+
+  messageBox.textContent = message;
+  toast.classList.add("show");
+
+  clearTimeout(toastTimer);
+
+  toastTimer = setTimeout(function() {
+    toast.classList.remove("show");
+  }, 3500);
+}
+
+/* YEAR */
+
+document.getElementById("currentYear").textContent =
+  new Date().getFullYear();
+
+/* CONTACT FORM - WHATSAPP */
+
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name =
+      document.getElementById("contactName").value.trim();
+
+    const email =
+      document.getElementById("contactEmail").value.trim();
+
+    const subject =
+      document.getElementById("contactSubject").value;
+
+    const message =
+      document.getElementById("contactMessage").value.trim();
+
+    if (!name || !email || !subject || !message) {
+      showToast("Veuillez remplir tous les champs.");
+      return;
+    }
+
+    const fullMessage =
+      "Bonjour Pharmacie Ramba.\n\n" +
+      "Nom : " + name + "\n" +
+      "Email : " + email + "\n" +
+      "Sujet : " + subject + "\n" +
+      "Message : " + message;
+
+    const whatsappURL =
+      "https://wa.me/25779750108?text=" +
+      encodeURIComponent(fullMessage);
+
+    window.open(whatsappURL, "_blank");
+
+    showToast("Votre message est prêt dans WhatsApp.");
+  });
+}
+
+/* =========================================
+ TRADUCTIONS
+ Les textes marqués data-i18n changent de langue.
+========================================= */
+
+const siteTranslations = {
+
+fr: {
+  "Accueil": "Accueil",
+  "À propos": "À propos",
+  "Nos pharmacies": "Nos pharmacies",
+  "Services": "Services",
+  "Localisation": "Localisation",
+  "Contact": "Contact",
+  "Votre santé, notre priorité.": "Votre santé, notre priorité.",
+  "Bienvenue chez Pharmacie Ramba": "Bienvenue chez Pharmacie Ramba",
+  "Découvrir nos pharmacies": "Découvrir nos pharmacies",
+  "Nous contacter": "Nous contacter"
+},
+
+rn: {
+  "Accueil": "Ahabanza",
+  "À propos": "Ibitwerekeye",
+  "Nos pharmacies": "Ama pharmacie yacu",
+  "Services": "Ibikorwa vyacu",
+  "Localisation": "Aho duherereye",
+  "Contact": "Twandikire",
+  "Votre santé, notre priorité.": "Amagara yawe ni yo ntumbero yacu.",
+  "Bienvenue chez Pharmacie Ramba": "Murakaza neza muri Pharmacie Ramba",
+  "Découvrir nos pharmacies": "Raba ama pharmacie yacu",
+  "Nous contacter": "Twandikire"
+},
+
+en: {
+  "Accueil": "Home",
+  "À propos": "About us",
+  "Nos pharmacies": "Our pharmacies",
+  "Services": "Services",
+  "Localisation": "Location",
+  "Contact": "Contact",
+  "Votre santé, notre priorité.": "Your health, our priority.",
+  "Bienvenue chez Pharmacie Ramba": "Welcome to Pharmacie Ramba",
+  "Découvrir nos pharmacies": "Discover our pharmacies",
+  "Nous contacter": "Contact us"
+}
+
+};
+
+/* Changer les textes sans casser les icônes */
+
+function changeSiteLanguage(language) {
+  const dictionary = siteTranslations[language];
+
+  if (!dictionary) return;
+
+  document.querySelectorAll(".nav a").forEach(function(link) {
+    const original = link.dataset.originalText ||
+      link.textContent.trim();
+
+    if (!link.dataset.originalText) {
+      link.dataset.originalText = original;
+    }
+
+    link.textContent = dictionary[link.dataset.originalText] ||
+      link.dataset.originalText;
+  });
+
+  const heroLabel = document.querySelector(".hero-label");
+
+  if (heroLabel) {
+    const icon = heroLabel.querySelector("i");
+    const text = dictionary["Bienvenue chez Pharmacie Ramba"] ||
+      "Bienvenue chez Pharmacie Ramba";
+
+    heroLabel.textContent = "";
+    if (icon) heroLabel.appendChild(icon);
+    heroLabel.appendChild(document.createTextNode(" " + text));
+  }
+
+  const heroTitle = document.querySelector(".hero h1 span");
+
+  if (heroTitle) {
+    heroTitle.textContent =
+      dictionary["Votre santé, notre priorité."] ||
+      "notre priorité.";
+  }
+
+  const firstButton = document.querySelector(
+    ".hero-buttons .btn-primary"
+  );
+
+  if (firstButton) {
+    const icon = firstButton.querySelector("i");
+    firstButton.textContent =
+      dictionary["Découvrir nos pharmacies"] ||
+      "Découvrir nos pharmacies";
+
+    if (icon) firstButton.prepend(icon);
+  }
+
+  const secondButton = document.querySelector(
+    ".hero-buttons .btn-outline"
+  );
+
+  if (secondButton) {
+    const icon = secondButton.querySelector("i");
+    secondButton.textContent =
+      dictionary["Nous contacter"] || "Nous contacter";
+
+    if (icon) secondButton.prepend(icon);
+  }
+
+  document.documentElement.lang = language;
+
+  try {
+    localStorage.setItem("rambaLanguage", language);
+  } catch (error) {
+    console.warn("La préférence de langue ne peut pas être enregistrée.");
+  }
+
+  showToast(
+    language === "rn" ? "Ururimi rwahinduwe." :
+    language === "en" ? "Language changed." :
+    "Langue modifiée."
+  );
+}
+
+/* Sélecteur de langue */
+
+const languageSelect =
+  document.getElementById("languageSelect");
+
+if (languageSelect) {
+  languageSelect.addEventListener("change", function() {
+    changeSiteLanguage(this.value);
+  });
+
+  let savedLanguage = "fr";
+
+  try {
+    savedLanguage =
+      localStorage.getItem("rambaLanguage") || "fr";
+  } catch (error) {
+    savedLanguage = "fr";
+  }
+
+  languageSelect.value = savedLanguage;
+  changeSiteLanguage(savedLanguage);
+}
+
+/* MESSAGE D'ACCUEIL */
+
+window.addEventListener("load", function() {
+  setTimeout(function() {
+    const language =
+      document.getElementById("languageSelect")?.value || "fr";
+
+    if (language === "rn") {
+      showToast("Murakaza neza kuri Pharmacie Ramba!");
+    } else if (language === "en") {
+      showToast("Welcome to Pharmacie Ramba!");
+    } else {
+      showToast("Bienvenue chez Pharmacie Ramba !");
+    }
+  }, 1000);
+});
+</script>
+
+<!-- FIN DE LA PARTIE 4/4 -->
+
+</body>
+</html>
+
+
+
+  
+</body>
+</html>
